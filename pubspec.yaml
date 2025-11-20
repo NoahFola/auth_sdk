@@ -1,0 +1,27 @@
+name: auth_sdk
+description: "A new Flutter package project."
+version: 0.0.1
+publish_to: 'none' # Add this if you don't intend to publish to pub.dev yet
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mocktail: 
+  equatable: 
+  go_router: 
+  palette_generator: ^0.3.3+7
+  supabase_flutter:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0 # Note: v5.0.0 might require very new Dart SDKs
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
